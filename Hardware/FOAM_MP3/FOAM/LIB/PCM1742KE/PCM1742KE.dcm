@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP PCM1742KE
+D 106dB SNR Stereo DAC
+K
+F http://www.ti.com/lit/gpn/pcm1742
+$ENDCMP
+#
+#End Doc Library

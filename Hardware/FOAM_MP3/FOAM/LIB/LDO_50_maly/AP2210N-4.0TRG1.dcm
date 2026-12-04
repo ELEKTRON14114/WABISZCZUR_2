@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP AP2210N-4.0TRG1
+D Linear Voltage Regulator IC Positive Fixed 1 Output 300mA SOT-23-3
+K
+F https://www.tme.eu/Document/900ad3b3847d2fe6f61880e71dba71cc/AP2210.pdf
+$ENDCMP
+#
+#End Doc Library

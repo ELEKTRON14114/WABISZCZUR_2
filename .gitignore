@@ -1,0 +1,21 @@
+# MPLAB X
+*.X/build/
+*.X/dist/
+*.X/nbproject/private/
+*.X/debug/
+
+# KiCad
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+fp-info-cache
+*.lck
+
+# Systemowe
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPA6138A2PWR
+D DIRECTPATH Headphone Driver with Adjustable Gain
+K
+F http://www.ti.com/lit/gpn/tpa6138a2
+$ENDCMP
+#
+#End Doc Library

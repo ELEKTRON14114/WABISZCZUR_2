@@ -1,0 +1,190 @@
+(footprint "LCD_128x64"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 25.200619 -5.49182 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "fca292ac-2bbe-4044-a7f6-a905972b47ee")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "LCD_128x64"
+		(at 25.200619 -3.99182 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6ab24834-c676-417e-bd78-7db464ab3ca6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 25.200619 -4.99182 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c7aa2a52-d43d-4cfb-b416-6d5f6657e2f5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 25.200619 -4.99182 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20a0987c-35aa-44c0-bc05-fc4677f75017")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 25.200619 -4.99182 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8024398-925e-4549-9a8e-19080a04bd1d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start 0 0)
+		(end 45 40)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "00fdb3f8-668b-45fa-a5bd-ad1140135b76")
+	)
+	(fp_rect
+		(start 5 5)
+		(end 40 34)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "9fd17660-b855-4266-99d9-446e8d267b8c")
+	)
+	(fp_rect
+		(start 12 40)
+		(end 31 91)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "309962db-1641-441e-810e-4d286245d738")
+	)
+	(fp_rect
+		(start -0.5 23.4)
+		(end 1.2 27.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "b3138d34-c7dc-416a-bf5f-ddb03b9cb83b")
+	)
+	(fp_rect
+		(start 43.8 23.4)
+		(end 45.5 27.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "710c729b-b508-48b6-afde-23a291a7a66a")
+	)
+	(fp_circle
+		(center 0 40)
+		(end 0.45 40)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "84a9a938-1176-476b-b26b-bc139e5df939")
+	)
+	(fp_circle
+		(center 45 0)
+		(end 45.45 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill none)
+		(layer "Edge.Cuts")
+		(uuid "46dcff18-f5c6-4198-85af-aa31237387f1")
+	)
+	(fp_text user "128x64"
+		(at 15 21 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "351902d2-a529-4844-be4d-b8a7ae9556a3")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 25.200619 -2.49182 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a6724e4f-77e4-4e7f-8ba0-f14f85c1b852")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "A" thru_hole rect
+		(at 5 38.4)
+		(size 3.5715 1.762)
+		(drill oval 2.2 0.8)
+		(layers "*.Cu" "*.SilkS" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "42d13274-9a80-440f-91b0-aafa9f424e31")
+	)
+	(pad "K" thru_hole rect
+		(at 40 38.4)
+		(size 3.5715 1.762)
+		(drill oval 2.2 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 45)
+		(uuid "71edc809-7347-43e1-8afd-d2031993c76d")
+	)
+)

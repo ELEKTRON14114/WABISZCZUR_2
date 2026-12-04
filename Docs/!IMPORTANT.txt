@@ -1,0 +1,21 @@
+Kolejność lutowania PŁYTKI I URUCHOMIENIE
+0) Sprawdzić, czy na obwodach zasilania nie ma zwarcia
+1) Lutować wszystkie SMD: R, C
+2) Lutować LDO: U4, U5, IC4
+3) Ograniczyć prąd na zasilaczu laboratoryjnym do 80mA 6V
+4) Zasilić układ lutując się bezpośrednio do TP18 (6V) oraz TP19 (GND)
+5) Nie oczekujemy większego poboru niż 80mA, jeśli jest inaczej: znaleźć zwarcie;
+   Pierwsi podejrzani: przegrzane kondensatory tantalowe
+6) Zmierzyć napięcia na LDO: 3v3 digital, 3v3 & 5v0 analog. Jeśli napięcia są inne, prawdopodobnie nie dałeś mostka R1: 0R lub masz uszkodzone podzespoły
+7) Odłączyć zasilanie i GND
+8) Przylutować U1, Kwarc Y1, Uruchmić zasilanie, zmierzyć oscyloskopem sygnał na TP6, TP7: Oczekiwany sinus 24.576 MHz. Odłączyć zasilanie i masę
+9) Przylutować Wzmacniacz audio, sprawdzić czy na zasilaniu nie pojawiło się zwarcie
+10) Podać sygnał sinus audio lub cichą muzykę na TP16 (Lewy kanał wejściowy) oraz TP17 (Prawy kanał wejściowy). Oczekiwany wzmocniony sygnał bez zniekształceń na TP15 (L) oraz TP14 (R). Można też podłączyć słuchawki jako obciążenie
+11) Dodać DAC PCM, przetestować, czy nie doszło do zwarcia w trakcie lutowania
+12) Ostrożnie przylutować główny mikrokontroler, który jeśli pochodzi z odzysku: został sprawdzony, czy nie jest uszkodzony.
+13) Pod pady TP1..TP5 wlutować się programatorem typu PICKIT4 (lub nowszy). Pierwsze programowanie lub celem samego aktualizowania kodu może odbywać się wyłącznie z napięciem 3v3 dostarczanym przez PICKIT4. Jeśli chcesz rozwijać projekt, to w ustawieniu projektu w MPLAB STUDIO musisz WYŁĄCZYĆ zasilanie 3.3V dostarczane z programatora i zasilać całą płytkę z 6V. Bez tego ukłąd nie będzie działał poprawnie.
+W miarę umiejętności lutować pozostałe podzespoły. Wszelkiej maści "plastiki" zostawić raczej na sam koniec, by jak najmniej je nagrzewać.
+
+Możliwe jest też zlutowanie wszystkiego od razu (np. stencil+pasta+hotplate) i też zadziałać powinno.
+
+OBOWIĄZKOWO URUCHAMIAĆ Z OGRANICZENIEM PRĄDOWYM NA ZASILACZU! Układ w normalnym trybie pobiera 100..105mA (132mA przy BUGu karty SD ze śmieci).
